@@ -18,7 +18,7 @@
  * webida.editor.text-editor
  * webida.editor.example.svg
  * webida.editor.example.multi-content
- * webida.preference
+ * [[webida.preference]]
  * ...
 
 #### &nbsp; Contribution Guides
